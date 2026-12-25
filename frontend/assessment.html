@@ -1,54 +1,76 @@
-
 <!DOCTYPE html>
 <html lang="en">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Learning Assessment - MINDPRINT AI</title>
+    <title>MINDPRINT AI - Learning Assessment</title>
     <link rel="stylesheet" href="style.css">
 </head>
+
 <body>
 
     <h1>MINDPRINT AI</h1>
-    <h2>Learning Assessment</h2>
+    <h2>Student Learning Assessment</h2>
 
-    <p>Review your learning and test your understanding with AI-powered questions.</p>
+    <p>Submit your answer to analyze your learning mastery.</p>
 
     <div class="assessment-box">
 
-        <p>Question 1 of 10</p>
+        <form id="assessmentForm">
 
-        <h3>What is the main topic of your learning material?</h3>
+            <label for="studentName">Student Name</label>
+            <input
+                type="text"
+                id="studentName"
+                placeholder="Enter your name"
+                required
+            >
 
-        <form id="assessmentForm"></form>
-            <label>
-                <input type="radio" name="answer" value="A">
-                A. Artificial Intelligence
-            </label>
+            <label for="question">Question</label>
+            <textarea
+                id="question"
+                rows="3"
+                required
+            >What is Artificial Intelligence?</textarea>
 
-            <label>
-                <input type="radio" name="answer" value="B">
-                B. Machine Learning
-            </label>
+            <label for="studentAnswer">Your Answer</label>
+            <textarea
+                id="studentAnswer"
+                rows="5"
+                placeholder="Type your answer here..."
+                required
+            ></textarea>
 
-            <label>
-                <input type="radio" name="answer" value="C">
-                C. Web Development
-            </label>
+            <button type="submit">Analyze Answer</button>
 
-            <label>
-                <input type="radio" name="answer" value="D">
-                D. Data Science
-            </label>
-
-            <button type="submit" form="assessmentForm">Submit Answer</button>
         </form>
-        <p id="answerMessage"></p>
-        <a href="index.html">Back to PDF Upload</a>
-        <a href="dashboard.html">View Student Dashboard</a>
-        
-        
+
+        <p id="loadingMessage"></p>
+        <p id="errorMessage"></p>
+
+        <div id="resultBox" style="display: none;">
+
+            <h2>Analysis Result</h2>
+
+            <p>Mastery Score: <span id="masteryScore"></span></p>
+
+            <p>Mastery Level: <span id="masteryLevel"></span></p>
+
+            <p>Misconception: <span id="misconception"></span></p>
+
+        </div>
+
     </div>
-<script src="assessment.js"></script>
+
+    <p>
+        <a href="index.html">Back to PDF Upload</a>
+    </p>
+
+    <p>
+        <a href="dashboard.html">View Student Dashboard</a>
+    </p>
+
+    <script src="assessment.js"></script>
+
 </body>
 </html>
