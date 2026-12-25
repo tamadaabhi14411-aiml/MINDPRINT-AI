@@ -254,3 +254,82 @@ p {
     }
 
 }
+/* Day 4 - Student Answer Form */
+
+#assessmentForm {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    text-align: left;
+}
+
+#assessmentForm label {
+    font-weight: bold;
+    margin-top: 10px;
+}
+
+#assessmentForm input,
+#assessmentForm textarea {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #CBD5E1;
+    border-radius: 8px;
+    font-size: 16px;
+    font-family: Arial, sans-serif;
+    box-sizing: border-box;
+}
+
+#assessmentForm textarea {
+    resize: vertical;
+}
+
+#assessmentForm button {
+    background-color: #2563EB;
+    color: white;
+    padding: 14px;
+    border: none;
+    border-radius: 8px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    margin-top: 12px;
+}
+
+#assessmentForm button:hover {
+    background-color: #1D4ED8;
+}
+
+#assessmentForm button:disabled {
+    background-color: #94A3B8;
+    cursor: not-allowed;
+}
+
+#loadingMessage {
+    color: #2563EB;
+    font-weight: bold;
+    margin-top: 15px;
+}
+
+#errorMessage {
+    color: red;
+    font-weight: bold;
+    margin-top: 15px;
+}
+
+#resultBox {
+    background-color: #EFF6FF;
+    border: 1px solid #93C5FD;
+    border-radius: 12px;
+    padding: 20px;
+    margin-top: 20px;
+    text-align: left;
+}
+
+#resultBox h2 {
+    color: #1D4ED8;
+}
+
+#resultBox p {
+    margin: 12px 0;
+    line-height: 1.5;
+}
